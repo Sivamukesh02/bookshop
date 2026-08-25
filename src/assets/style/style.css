@@ -1,0 +1,190 @@
+body{
+    overflow-x: hidden;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.navbar-brand{
+    font-weight: bold;
+}
+
+
+.nav-item a{
+    font-weight: bold;
+}
+.nav-item a:hover{
+    transform: scale(1.2);
+    font-weight: bold;
+}
+.carousel-inner .carousel-item{
+    height: 550px;
+}
+
+
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: white;
+    padding: 20px;
+    color: black;
+}
+.footer .foot{
+    font-style: italic;
+    text-align: center;
+}
+.footer p:hover{
+    transform: scale(1.1);
+}
+.footer h4{
+    font-weight: bold;
+    color: darkolivegreen;
+}
+.footer .footlogin{
+        background-color: white;
+        padding: 10px;
+        border:2px solid;
+        border-radius: 40px;
+        text-align: center;
+}
+.footlogin input{
+    border-radius: 10px;
+    padding: 10px;
+    background-color: white;
+    border:1px solid;
+}
+.footlogin h4{
+    color: black;
+    font-style: normal;
+}
+.footlogin button{
+    transition: transform 0.5s ease;
+    width: 150px;
+}
+.footlogin button:hover{
+    transform: scale(0.95);
+}
+.foot1{
+    text-align: center;
+}
+@media(max-width:768px){
+    .foot .footlogin button,
+    .footlogin input{
+        width: 100%;
+    }
+}
+
+.container .row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.row .card{
+    margin-top: 4%;
+    margin-bottom: 4%;
+    text-align: center;
+    border: 1px solid;
+    transition: transform 0.5s ease;
+    padding: 10px;
+    
+}
+.card:hover{
+    border:2px solid black;
+    transform: scale(0.95);
+}
+.card img{
+    height: 200px;
+}
+
+.about .aboutimage{
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    margin-top: 4%;
+    margin-bottom: 4%;
+}
+
+
+.about .aboutimage{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    margin: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+.aboutimage{
+    background-color: white;
+    border-radius: 30px;
+    overflow: hidden;
+}
+.aboutimage img{
+    transition: transform 0.5s ease;
+    object-fit: cover;
+}
+.aboutimage img:hover{
+    transform: scale(0.91);
+}
+@media(max-width:768px){
+    .about .aboutimage{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+}
+.forms{
+        max-width: 600px;
+        margin: 40px auto;
+        padding: 30px;
+        background-color:white;
+        color: black;
+        border-radius: 15px;
+        border: 2px solid ;
+    }
+    .form{
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+    .forms label{
+        display: block;
+        font-weight: 500;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+        color: black;
+    }
+    .forms input,
+    .forms select,
+    .forms option{
+        width: 100%;
+        padding: 7px;
+        margin: 10px;
+        border-radius: 6px;
+        border: 1.5px solid rgb(0, 0, 0);
+        box-sizing: border-box;
+        text-transform: uppercase;
+        
+    }
+    button{
+        width: 100%;
+        padding: 10px;
+        margin: 10px;
+        border-radius: 6px;
+        transition: background-color 0.5s ease,transform 0.3s ease;
+        border: 2px solid gainsboro;
+        background-color: rgb(154, 117, 15);
+        color: white;
+    }
+    button:hover{
+        background-color: rgb(219, 186, 20);
+        color: black;
+        transform: scale(0.95);
+    }
+    .form .form1{
+        height: 80px;
+    }
+    @media(max-width:768px){
+        .forms{
+            margin: 10px;
+        }
+    }
